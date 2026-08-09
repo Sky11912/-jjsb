@@ -1,0 +1,5 @@
+长沙华中涉外职业高中官网 - GitHub Pages 纯静态部署版
+
+重要：ZIP 不能直接作为网站入口。请先解压，再把解压出来的 index.html、assets 文件夹等上传到仓库根目录。
+
+Pages: main / (root)
